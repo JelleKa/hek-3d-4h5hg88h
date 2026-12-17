@@ -19,5 +19,5 @@ const b2=S[10][i],b1=b2-S[11][i],b0=Math.max(0,b1-S[12][i]),s0=L[b0]**2*4,s1=L[b
 const x=(S[13][i]-32)/31,y=(S[14][i]-32)/31,z=(S[15][i]-32)/31,w=Math.sqrt(Math.max(0,1-x*x-y*y-z*z));
 const a0=1-2*(y*y+z*z),a1=2*(x*y-z*w),a2=2*(x*z+y*w),e0=2*(x*y+z*w),e1=1-2*(x*x+z*z),e2=2*(y*z-x*w),c0=2*(x*z-y*w),c1=2*(y*z+x*w),c2=1-2*(x*x+y*y),h=16*i+8;
 H[h]=half(a0*a0*s0+a1*a1*s1+a2*a2*s2);H[h+1]=half(a0*e0*s0+a1*e1*s1+a2*e2*s2);H[h+2]=half(a0*c0*s0+a1*c1*s1+a2*c2*s2);H[h+3]=half(e0*e0*s0+e1*e1*s1+e2*e2*s2);H[h+4]=half(e0*c0*s0+e1*c1*s1+e2*c2*s2);H[h+5]=half(c0*c0*s0+c1*c1*s1+c2*c2*s2);U[8*i+7]=kl}
-window.MODEL=M;window.SPLAT_N=N;window.SPLAT_B64=C;window.POSE={};const s=document.createElement('script');s.src='viewer.js?v=2dedd141';s.onerror=()=>fout('Laden lukt niet. Ververs de pagina.');document.body.append(s)}
+window.MODEL=M;window.SPLAT_N=N;window.SPLAT_B64=C;window.POSE={};const s=document.createElement('script');s.src='viewer.js?v=49c4d71c';s.onerror=()=>fout('Laden lukt niet. Ververs de pagina.');document.body.append(s)}
 catch(e){console.error(e);fout('Laden lukt niet. Controleer de verbinding en ververs de pagina.')}})();
